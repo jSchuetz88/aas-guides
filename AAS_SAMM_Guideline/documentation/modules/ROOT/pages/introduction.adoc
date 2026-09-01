@@ -302,12 +302,13 @@ Main features:
 * Validate Aspect Models
 * Import and export namespace packages for an Aspect Model
 * *Generate corresponding artifacts for an Aspect Model:*
-** HTML documentation
+** HTML documentationartifacts
 ** Diagrams in PNG or SVG format
 ** *Asset Administration Shell (AAS) submodel template*
 ** Java classes
 ** OpenAPI specification for an Aspect Model
 ** AsyncAPI specification for an Aspect Model
+** Example Parquet payload data
 ** Example JSON payload data
 ** JSON-LD representation
 ** JSON schema
